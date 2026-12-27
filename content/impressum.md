@@ -10,7 +10,6 @@ Bodelschwinghstraße 21
 Tel.: +49 176 80727576  
 E-Mail: <sven@walther.world>  
 Internet: <https://cv.walther.world>  
-Twitter: @SvenWal
 
 ## Inhaltlich Verantwortlicher gemäß § 10 Absatz 3 MDStV:
 Sven Walther (Anschrift wie oben)  

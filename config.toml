@@ -36,9 +36,15 @@ pygmentsStyle = "solarized-dark"
 
 [[menu.main]]
     name = "Blog"
-    pre = "<i class='fas fa-blog fa-lg'></i>" #Choose your favorite font from Font Awesome
+    pre = "<i class='fas fa-rss fa-lg'></i>" #Choose your favorite font from Font Awesome
     url = "/blog/"
     weight = 10
+
+[[menu.main]]
+    name = "Apps"
+    pre = "<i class='fas fa-boxes fa-lg'></i>" #Choose your favorite font from Font Awesome
+    url = "https://apps.svenwal.de"
+    weight = 15
 
 [[menu.main]]
     name = "Mastodon"
