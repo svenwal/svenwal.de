@@ -1,19 +1,16 @@
 ---
-title: "TBD"
+title: "Star Micronics LC-10"
 date: 2024-01-07T14:18:04+02:00
 draft: false
 type: page
 layout: museum
-manufacturer: To be done
-name: To be done
-photo: /img/museum/
-logo: /img/logos/
-year: 9999
+manufacturer: Star Micronics
+name: LC-10
+year: 1987
 state: working
 links:
-  - title: "Wikipedia (EN)"
-    url: https://en.wikipedia.org/wiki/Commodore_64
-
+  - title: "Computing History"
+    url: https://www.computinghistory.org.uk/det/36036/Star-Micronics-LC-10/
 ---
 
-To be done
+The Star Micronics LC-10 is a 9-pin dot-matrix printer from the late 1980s. It printed 80 columns, supported near-letter-quality text and was a popular, affordable choice for home computers of the era.

@@ -1,19 +1,16 @@
 ---
-title: "TBD"
+title: "DJI Phantom 3"
 date: 2024-01-07T14:18:04+02:00
 draft: false
 type: page
 layout: museum
-manufacturer: To be done
-name: To be done
-photo: /img/museum/
-logo: /img/logos/
-year: 9999
+manufacturer: DJI
+name: Phantom 3
+year: 2015
 state: working
 links:
   - title: "Wikipedia (EN)"
-    url: https://en.wikipedia.org/wiki/Commodore_64
-
+    url: https://en.wikipedia.org/wiki/DJI_Phantom
 ---
 
-To be done
+A quadcopter from the 2015 Phantom series with an integrated camera on a gimbal. The Phantom 3 was one of the drones that made aerial photography accessible to hobbyists.

@@ -1,19 +1,13 @@
 ---
-title: "TBD"
+title: "Mixed gadgets"
 date: 2024-01-07T14:18:04+02:00
 draft: false
 type: page
 layout: museum
-manufacturer: To be done
-name: To be done
-photo: /img/museum/
-logo: /img/logos/
-year: 9999
-state: working
-links:
-  - title: "Wikipedia (EN)"
-    url: https://en.wikipedia.org/wiki/Commodore_64
-
+manufacturer: Various
+name: Mixed gadget shelf
+year: Various
+state: Collection
 ---
 
-To be done
+A shelf for everything that does not fit anywhere else: handheld consoles, calculators, watches and other small gadgets from the last decades. A little trip through personal computing history.
