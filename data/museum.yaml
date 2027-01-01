@@ -1,0 +1,130 @@
+# Exhibits on the museum shelf. x1,y1,x2,y2 refer to the photo scaled to 800x705.
+- name: "iMac G3"
+  slug: imacg3
+  coords: [0, 0, 152, 123]
+- name: "iMac G4"
+  slug: imacg4
+  coords: [6, 129, 211, 259]
+- name: "First Intel iMac"
+  slug: imacintel
+  coords: [23, 170, 216, 408]
+- name: "iMac"
+  slug: imac
+  coords: [50, 421, 218, 551]
+- name: "DJI Mini 4 Pro"
+  slug: mini4pro
+  coords: [17, 590, 110, 702]
+- name: "DJI Phantom 3"
+  slug: phantom3
+  coords: [110, 566, 218, 680]
+- name: "Commodore C64"
+  slug: c64
+  coords: [239, 167, 358, 224]
+- name: "Commodore 1541"
+  slug: 1541
+  coords: [367, 195, 428, 221]
+- name: "Commodore 1084S"
+  slug: 1084s
+  coords: [260, 235, 382, 336]
+- name: "Commodore Amiga 500"
+  slug: amiga500
+  coords: [257, 346, 395, 413]
+- name: "Siemens S4"
+  slug: siemens-s4
+  coords: [245, 431, 264, 475]
+- name: "Siemens S45"
+  slug: siemens-s45
+  coords: [275, 436, 294, 474]
+- name: "Apple iPhone (1st generation)"
+  slug: iphone-original
+  coords: [300, 436, 323, 476]
+- name: "Apple iPhone 5"
+  slug: iphone-5
+  coords: [337, 435, 358, 473]
+- name: "Apple iPhone 4"
+  slug: iphone-4
+  coords: [364, 436, 384, 473]
+- name: "Apple iPhone 12 Pro Max"
+  slug: iphone-12-pro-max
+  coords: [396, 422, 422, 473]
+- name: "Commodore Amiga 3000T/UX"
+  slug: amiga3000tux
+  coords: [278, 485, 425, 700]
+- name: "Star LC-10"
+  slug: starlc10
+  coords: [450, 162, 560, 224]
+- name: "Apple ][ europlus"
+  slug: apple2europlus
+  coords: [448, 235, 565, 353]
+- name: "SPARCstation 5"
+  slug: sparcstation5
+  coords: [448, 373, 585, 428]
+- name: "MP3 player with 32 MB"
+  slug: player-white
+  coords: [442, 449, 464, 481]
+- name: "Apple iPod (3rd generation)"
+  slug: ipod-3g
+  coords: [467, 441, 492, 481]
+- name: "Apple iPod shuffle (1st generation)"
+  slug: ipod-shuffle
+  coords: [496, 450, 508, 480]
+- name: "Apple iPod photo"
+  slug: ipod-photo
+  coords: [509, 441, 532, 480]
+- name: "Apple iPod nano (PRODUCT) RED"
+  slug: ipod-nano-red
+  coords: [532, 450, 551, 480]
+- name: "Apple iPod touch"
+  slug: ipod-touch
+  coords: [551, 441, 577, 483]
+- name: "Sharp PC-1403H"
+  slug: sharp-pc1403h
+  coords: [441, 528, 486, 559]
+- name: "Palm III"
+  slug: palm-iii
+  coords: [486, 521, 511, 557]
+- name: "Palm Vx"
+  slug: palm-vx
+  coords: [512, 520, 539, 558]
+- name: "Apple Newton MessagePad 130"
+  slug: newton-130
+  coords: [540, 501, 570, 557]
+- name: "Apple iPad mini (1st generation)"
+  slug: ipad-mini
+  coords: [476, 495, 526, 528]
+- name: "Apple MacBook Pro 2011"
+  slug: macbookpro2011
+  coords: [650, 174, 787, 229]
+- name: "IBM Personal Computer Display"
+  slug: ibmpcdisplay
+  coords: [600, 261, 753, 345]
+- name: "IBM Personal Computer XT"
+  slug: ibmpcxt
+  coords: [600, 364, 781, 428]
+- name: "Maxtor hard disk"
+  slug: harddisk
+  coords: [596, 441, 619, 485]
+- name: "Opened hard disk"
+  slug: harddisk-open
+  coords: [619, 445, 638, 480]
+- name: "Sony Walkman WM-FX40"
+  slug: sony-wm-fx40
+  coords: [639, 446, 664, 480]
+- name: "Fujifilm FinePix F601 Zoom"
+  slug: finepix-f601
+  coords: [665, 448, 688, 479]
+- name: "Nintendo Game Boy"
+  slug: gameboy
+  coords: [688, 436, 718, 481]
+- name: "Second hard disk"
+  slug: harddisk-flat
+  coords: [606, 492, 641, 509]
+- name: "Graphics card"
+  slug: graphics-card
+  coords: [649, 492, 692, 509]
+- name: "Small chips on display"
+  slug: chips
+  coords: [700, 492, 762, 509]
+- name: "Apple MacPro 3.1"
+  slug: macpro31
+  coords: [614, 519, 743, 700]

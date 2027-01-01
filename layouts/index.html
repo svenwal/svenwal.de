@@ -19,9 +19,15 @@
         </p>
         <!-- navigation -->
         <nav>
-          <ul>
+          <ul class="tiles">
             {{ range .Site.Menus.main }}
-            <li><a title="{{ .Name }}" href="{{ .URL }}" aria-label="{{ .Identifier }}">{{ .Pre }}</a></li>
+            <li>
+              <a href="{{ .URL }}">
+                {{ .Pre }}
+                <span class="name">{{ .Name }}</span>
+                <span class="text">{{ .Params.text }}</span>
+              </a>
+            </li>
             {{ end }}
           </ul>
         </nav>

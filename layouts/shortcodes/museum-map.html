@@ -1,0 +1,15 @@
+<svg class="museum-map" viewBox="0 0 800 705" role="group" aria-label="Photo of the museum shelf">
+  <image href="{{ "img/museum.jpeg" | relURL }}" width="800" height="705" />
+  {{- range site.Data.museum }}
+  {{- $c := .coords }}
+  <a href="{{ printf "museum-details/%s/" .slug | relURL }}" aria-label="{{ .name }}" tabindex="-1">
+    <title>{{ .name }}</title>
+    <rect x="{{ index $c 0 }}" y="{{ index $c 1 }}" width="{{ sub (index $c 2) (index $c 0) }}" height="{{ sub (index $c 3) (index $c 1) }}" />
+  </a>
+  {{- end }}
+</svg>
+<ul class="museum-list">
+  {{- range site.Data.museum }}
+  <li><a href="{{ printf "museum-details/%s/" .slug | relURL }}">{{ .name }}</a></li>
+  {{- end }}
+</ul>

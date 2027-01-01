@@ -18,7 +18,7 @@ pygmentsStyle = "solarized-dark"
         SvenWal is my nick since the 90s.
         Find here all my social media stufff as well as my primary blog.
     """
-    publicationYear = "2026"
+    publicationYear = "2027"
     listPageDateFormat = "January 2006" # See https://gohugo.io/functions/format/
     singlePageDateFormat = "January 2, 2006"
 
@@ -36,42 +36,64 @@ pygmentsStyle = "solarized-dark"
 
 [[menu.main]]
     name = "Blog"
-    pre = "<i class='fas fa-rss fa-lg'></i>" #Choose your favorite font from Font Awesome
+    pre = "<i class='fas fa-rss fa-lg'></i>"
     url = "/blog/"
     weight = 10
+    [menu.main.params]
+      text = "Tech articles and news"
 
 [[menu.main]]
     name = "Apps"
-    pre = "<i class='fas fa-boxes fa-lg'></i>" #Choose your favorite font from Font Awesome
+    pre = "<i class='fas fa-boxes fa-lg'></i>"
     url = "https://apps.svenwal.de"
     weight = 15
+    [menu.main.params]
+      text = "Apps and tools I built"
+
+[[menu.main]]
+    name = "Museum"
+    pre = "<i class='fas fa-desktop fa-lg'></i>"
+    url = "/museum/"
+    weight = 17
+    [menu.main.params]
+      text = "My home computer museum"
+
+[[menu.main]]
+    name = "World Trip"
+    pre = "<i class='fas fa-globe-americas fa-lg'></i>"
+    url = "https://exmo.travel"
+    weight = 18
+    [menu.main.params]
+      text = "Travelling the world at exmo.travel"
 
 [[menu.main]]
     name = "Mastodon"
     pre = "<i class='fab fa-mastodon fa-lg'></i>"
     url = "https://mastodon.cloud/@svenwal"
     weight = 20
-
-[[menu.main]]
-    name = "Twitter"
-    pre = "<i class='fab fa-twitter fa-lg'></i>"
-    url = "/twitter"
-    weight = 20
+    [menu.main.params]
+      text = "Follow my short posts"
 
 [[menu.main]]
     name = "GitHub"
     pre = "<i class='fab fa-github fa-lg'></i>"
     url = "https://github.com/svenwal"
     weight = 30
+    [menu.main.params]
+      text = "My code and projects"
 
 [[menu.main]]
     name = "Instagram"
     pre = "<i class='fab fa-instagram fa-lg'></i>"
     url = "https://www.instagram.com/svenwal/"
     weight = 40
+    [menu.main.params]
+      text = "My photos"
 
 [[menu.main]]
     name = "Email"
     pre = "<i class='fas fa-envelope fa-lg'></i>"
     url = "mailto:sven@svenwal.de"
     weight = 50
+    [menu.main.params]
+      text = "Write me a message"
